@@ -1,0 +1,30 @@
+### Date: 20-11-2026
+
+Svenska KraftNät Main Datasets
+https://data.svk.se/dataset/
+
+Svenska KraftNät: Physical Power Flow
+https://data.svk.se/dataset/net_cross_border_physical_flows/resource/4aa94b88-9f42-4f0a-a6a8-8e47aadc782a
+
+
+Svenska KraftNät: DayAhead Price
+https://data.svk.se/dataset/market_data_day_ahead_area_prices/resource/cf392ef3-7345-4e98-970e-83088c185570?filters=start_time_sweden%3A%257B%2522gte%2522%253A%25222022-01-26%2522%252C%2522lt%2522%253A%25222026-11-27T00%253A00%253A00%2522%257D
+
+Svenska KraftNät:aFRR Capacity Market
+https://data.svk.se/dataset/afrr_capacity_market/resource/6351d2cc-1657-43eb-b112-b8408c700529
+
+Svenska KraftNät: mFRR Capacity Market
+https://data.svk.se/dataset/mfrr_capacity_market/resource/0c56e30d-8fce-4c27-afc8-621c230ae34d
+
+Nordpool API from APIs IO.
+https://apis.io/apis/nordpool/nordpool-day-ahead-prices-api/
+
+Nordpool APIs from Nordpoolgroup
+https://data-api.nordpoolgroup.com/index.html#/
+
+Nordpool: Knowledge and FAQs
+https://developers.nordpoolgroup.com/reference/how-to-calculate-intraday-hourly-statistics
+
+GeoNames
+https://www.geonames.org/2661886/sweden.html
+

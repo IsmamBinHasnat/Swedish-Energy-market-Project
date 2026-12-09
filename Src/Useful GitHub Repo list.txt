@@ -1,0 +1,10 @@
+Useful GitHub Repo list
+
+Energy Prediction
+https://github.com/sandeshbhatjr/energy-prediction/blob/master/README.md
+
+DataScience Academy
+https://github.com/mqvida/PowerBI-DataScience/blob/master/Cap01/O%20Que%20e%20Business%20Intelligence.pdf
+
+Inkworks- Skill
+https://github.com/Moh4696/inkworks-skill
