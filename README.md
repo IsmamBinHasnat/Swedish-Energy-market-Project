@@ -19,6 +19,6 @@ The raw data is retrieved from the public website Svenska Kraftnät data service
 4. Directly query the the data from the Clean Excel/CSV/SQL Database to query the data into PowerBI.
 5. Add necessary DAX formulas to create additional columns, calculations and measures to perform Analysis.
 
-## Analysis Pages descriptions
-### Physical and Financial Flow analysis
+## Analysis Pages descriptions (WIP)
+### Physical and Financial Flow analysis (WIP)
 
