@@ -8,7 +8,9 @@ This analysis can answer potential questions like
 4. Which regions have highest average price and which regions have the lowest average prices over a specific timeline.
 5. In which region(s) the price of electricity fluctuates the most, and which region(s) the price are the most stable.
 6. Which Swedish region benefits financially the most from the power exchange and which Swedish region pays the most?
-7. What are some of the anomalies in power Exchanges and pricings? Which region has them and which time period it occurred? Identify those and further investigation could be done for those events. 
+7. What are some of the anomalies in power Exchanges and pricings? Which region has them and which time period it occurred? Identify those and further investigation could be done for those events.
+<br><br>
+<img width="1302" height="730" alt="image" src="https://github.com/user-attachments/assets/4fa8d968-24ed-481e-9676-b4a0bbb18641" />
 
 ## Methodology and Sources
 The raw data is retrieved from the public website Svenska Kraftnät data service (https://data.svk.se/). There are other websites those provide the similar data such as ENTSO-E, NordPool, SBC etc, all of them has their own API and methods to retrieve data. The following methodologies have been used to retrieve the data and perform the analysis. 
