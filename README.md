@@ -1,4 +1,4 @@
-# Swedish Energy market Project 
+# Swedish Energy market Analysis (Power Flow and Energy Price)
 This is a project to analyse the power flow and the corresponding financial assessment based on the price set by the ENTSO. In the analysis, Sweden has been kept in focus while the power flow within the neighboring countries/zones has been also assessed. 
 
 This analysis can answer potential questions like
