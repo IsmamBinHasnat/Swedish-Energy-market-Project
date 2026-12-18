@@ -21,9 +21,12 @@ The raw data is retrieved from the public website Svenska Kraftnät data service
 
 ## Analysis Pages descriptions (WIP)
 ### Power and Financial Flow
-Analyses the power flow between different Zones, focusing on the Nordic- specially Sweden. In the interactive dashboard, different zones (Serving Zone - where physical power is flowing from and Receiving Zone - Where physical power is flowing to) can be selected. Multiple selection is available. Additionally, specific year and month can be selected to assess the amount of power flow and equivalent of price paid or received by the zones who respectively received or provided power.   
+Analyses the power flow between different Zones, focusing on the Nordic- specially Sweden. In the interactive dashboard, different zones (Serving Zone - where physical power is flowing from and Receiving Zone - Where physical power is flowing to) can be selected. Multiple selection is available. Additionally, specific year and month can be selected to assess the amount of power flow and equivalent of price paid or received by the zones who respectively received or provided power. 
+
 
 <img width="1302" height="730" alt="image" src="https://github.com/user-attachments/assets/4fa8d968-24ed-481e-9676-b4a0bbb18641" />
+
+
 
 An example showing the power Flow from Zone SE3 to other zones (SE4, SE2, NO1, FL, DK1) in the year 2025. Total power flow between the zones have been 76.47 Terawatt-hours (76.47 million MWh) which was estimated to be 1.29 billion Euros. (Total price/cost is estimate since there is no clear indication on the pricing agreement between the zones.)
 
@@ -31,5 +34,22 @@ An example showing the power Flow from Zone SE3 to other zones (SE4, SE2, NO1, F
 <img width="1308" height="712" alt="image" src="https://github.com/user-attachments/assets/05cc710c-875a-4c98-a444-1ae0c1ce9492" />
 
 
-### Physical and Financial Flow analysis (WIP)
+### Overview of Stats/KPI
+This dashboard is an overview of the total KPI/Stats with similar filter options to choose different zones to analyse KPIs such as Top 3 maximum power flow amounts (with time and date), top 3 maximum spot price (with time and date) with graphical representation of the power flow corresponding financial expenditures. Example of the dashboard with and without selected zone(s) respectively. 
+
+<img width="1320" height="737" alt="image" src="https://github.com/user-attachments/assets/ab3eef41-49ec-4b95-bb65-d24bb8850a55" />
+
+<img width="1321" height="737" alt="image" src="https://github.com/user-attachments/assets/f1900acf-1249-4879-8c68-fb6bb2c4e7c5" />
+
+### Price Spread
+The dashboard helps analyse the price difference between 2 selected Zone and show the relevant metrics and trends for the price difference, possible to filter it based on year and month. Example: Price difference between the Zone SE3 and SE2 in the year 2026, and Price difference between the zones SE3 and DK2 for 2026 respectively are shown below.
+
+<img width="1297" height="723" alt="image" src="https://github.com/user-attachments/assets/7c2870f0-449a-48df-a5af-a1cc5a649dca" />
+
+<space>
+
+<img width="1295" height="722" alt="image" src="https://github.com/user-attachments/assets/c481fd47-ffbd-493e-ad64-27ca5c9b541d" />
+
+
+
 
